@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="af">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak — Koekenaap Primêre Skool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+
+<header>
+  <nav>
+    <a href="index.html" class="nav-brand">
+      <div class="crest">K</div>
+      <h2>Koekenaap Primêre Skool</h2>
+    </a>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Kieslys">☰</button>
+    <ul id="nav-links">
+      <li><a href="index.html">Tuis</a></li>
+      <li><a href="about.html">Oor Ons</a></li>
+      <li><a href="academics.html">Akademies</a></li>
+      <li><a href="admissions.html">Toelating</a></li>
+      <li><a href="news.html">Nuus</a></li>
+      <li><a href="contact.html" class="active">Kontak</a></li>
+      <li class="nav-cta"><a href="admissions.html">Doen Aansoek</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <span class="section-label">Kom in Kontak</span>
+  <h1>Kontak Ons</h1>
+</div>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>Ons hoor graag van u</h2>
+        <p>Of u 'n vraag oor toelating het, 'n skoolvisitering wil reël, of net 'n personeellid wil bereik — ons is hier om te help. Ons kantoor is oop Maandag tot Vrydag, 07:30 tot 14:00.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Adres</h4>
+              <p>Koekenaap, Wes-Kaap</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Telefoon</h4>
+              <p>012 345 6789</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <h4>E-pos</h4>
+              <p>info@koekenaap.skool.za</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Kantoorure</h4>
+              <p>Maandag – Vrydag, 07:30 – 14:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-box">
+        <h3>Stuur Vir Ons 'n Boodskap</h3>
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">Voornaam</label>
+              <input type="text" id="firstName" placeholder="Jan" required>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Van</label>
+              <input type="text" id="lastName" placeholder="Smit" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">E-posadres</label>
+            <input type="email" id="email" placeholder="jan@voorbeeld.co.za" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Onderwerp</label>
+            <select id="subject">
+              <option value="">Kies 'n onderwerp...</option>
+              <option>Toelatingsnavraag</option>
+              <option>Skoolvisitering</option>
+              <option>Akademiese Vraag</option>
+              <option>Algemene Navraag</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Boodskap</label>
+            <textarea id="message" placeholder="Hoe kan ons u help?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Stuur Boodskap →</button>
+        </form>
+        <p id="formMessage"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-brand" style="margin-bottom:16px; display:inline-flex;">
+        <div class="crest">K</div>
+        <h2 style="font-size:18px;">Koekenaap Primêre Skool</h2>
+      </a>
+      <p>Ons koester jong leerders en bou die leiers van môre in die hart van Koekenaap.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Vinnige Skakels</h4>
+      <ul>
+        <li><a href="about.html">Oor Ons</a></li>
+        <li><a href="academics.html">Akademie</a></li>
+        <li><a href="admissions.html">Toelating</a></li>
+        <li><a href="news.html">Nuus en Gebeure</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Toelating</h4>
+      <ul>
+        <li><a href="admissions.html">Hoe om Aansoek te Doen</a></li>
+        <li><a href="admissions.html">Vereistes</a></li>
+        <li><a href="admissions.html">Belangrike Datums</a></li>
+        <li><a href="contact.html">Navrae</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kontak</h4>
+      <ul>
+        <li><a href="mailto:info@koekenaap.skool.za">info@koekenaap.skool.za</a></li>
+        <li><a href="tel:0123456789">012 345 6789</a></li>
+        <li><a href="#">Koekenaap, Wes-Kaap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Koekenaap Primêre Skool. Alle regte voorbehou.</p>
+    <p><a href="contact.html">Privaatheidsbeleid</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
